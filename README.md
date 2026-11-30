@@ -3,8 +3,8 @@
 Power BI Dashboard to analyse a **₹317.79M pool of 500 Auto Loans** for Securitisation & Portfolio Risk Monitoring.
 
 ## 📸 Dashboard Preview
-![Page 1](Page1_Overview.png)
-![Page 2](Page2_Risk.png)
+![Page 1](Overview.png)
+![Page 2](Risk.png)
 
 ## Key Metrics
 - **Total Pool:** ₹317.79M | 500 Loans
